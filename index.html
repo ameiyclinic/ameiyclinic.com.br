@@ -91,7 +91,7 @@ nav.main{display:flex;gap:30px}nav.main a{text-decoration:none;color:var(--escur
 .about-photo-inner{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;max-width:280px}
 .about-photo-icon{width:34px;height:34px;stroke:var(--verde);fill:none;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 .about-photo-label{font-family:'Montserrat',sans-serif;font-size:14.5px;font-weight:500;color:var(--verde-esc);margin:2px 0 0;line-height:1.45}
-.pillars{background:var(--bege)}.pillar-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:880px;margin:0 auto}.pillar{background:var(--card);border-radius:var(--radius);padding:34px 30px;text-align:center}.pillar-icon{width:30px;height:30px;stroke:var(--verde);fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;display:block;margin:0 auto 14px}.pillar h3{font-size:24px;margin-bottom:10px;color:var(--verde-esc)}.pillar p{margin:0 auto;color:var(--cinza);font-size:15.5px;max-width:340px}
+.pillars{background:var(--bege)}.pillars .sec-head{margin-bottom:28px}.pillar-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:880px;margin:0 auto}.pillar{background:var(--card);border-radius:var(--radius);padding:24px 26px;text-align:center}.pillar h3{font-size:24px;margin-bottom:8px;color:var(--verde-esc)}.pillar p{margin:0 auto;color:var(--cinza);font-size:15.5px;max-width:340px}
 /* Treatments grid 3x2 */
 .treat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .tcard{background:var(--card);border:1px solid var(--bege);border-radius:var(--radius);padding:30px 26px;text-decoration:none;color:var(--escuro);display:flex;flex-direction:column;gap:14px}
@@ -206,7 +206,7 @@ dialog#privacy{border:0;border-radius:20px;padding:32px;max-width:640px;width:ca
  .wa-float{width:46px;height:46px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px))}.wa-float svg{width:23px;height:23px}.legal{padding-bottom:112px}
  section{padding-bottom:96px}.hero{padding-bottom:28px}.indicators{padding:28px 0}.reviews{padding-bottom:72px}.closing{padding-bottom:88px}.about-section{padding-bottom:88px}
  .ind{padding:14px 16px}.ind h3{font-size:21px}.ind h3 .ind-sub{font-size:21px}
- .pillar-grid{grid-template-columns:1fr}.pillar{padding:28px 22px}
+ .pillar-grid{grid-template-columns:1fr}.pillar{padding:20px 18px}.pillars .sec-head{margin-bottom:22px}
  .tcard{padding:26px 22px}.d-txt h3{font-size:27px}
  .cta-after{padding:28px 20px}
 }
@@ -249,11 +249,11 @@ dialog#privacy{border:0;border-radius:20px;padding:32px;max-width:640px;width:ca
   <div class="ind"><h3>Cuidar também é orientar</h3><p>Cada decisão é explicada com clareza, para que você escolha com segurança.</p></div>
 </div></div>
 <section id="sobre" class="about-section"><div class="wrap about-grid"><div class="about-text"><span class="eyebrow">Quem somos</span><h2 class="about-title">Uma história construída com cuidado e confiança.</h2><p>Desde 2011, em São Miguel Paulista, cuidamos de sorrisos e acompanhamos diferentes gerações de uma mesma família.</p><p>Somos uma clínica odontológica multidisciplinar que reúne profissionais de diferentes especialidades em uma mesma estrutura, proporcionando comodidade e continuidade no tratamento. Compartilhamos o compromisso com a qualidade, a segurança, a clareza e, acima de tudo, um atendimento acolhedor.</p><p>Acreditamos que cada sorriso conta uma história e respeitamos cada uma delas.</p><p>Para nós, cuidar da saúde bucal também é cuidar da autoestima, do bem-estar e da qualidade de vida. Nosso propósito é fazer parte de novos capítulos dessas histórias.</p><p>Amey Clinic</p><p>Cuidando do seu sorriso. Cuidando de você.</p></div><div class="about-photo" role="img" aria-label="Espaço reservado para a fotografia real da fachada da Amey Clinic"><div class="about-photo-inner"><svg class="about-photo-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18"/><path d="M5 21V8.5A1.5 1.5 0 0 1 6.5 7h5A1.5 1.5 0 0 1 13 8.5V21"/><path d="M13 10h4.5A1.5 1.5 0 0 1 19 11.5V21"/><path d="M8 10.5h2M8 14h2M8 17.5h2"/></svg><p class="about-photo-label">Fotografia real da fachada Amey</p></div></div></div></section>
-<section class="pillars" style="padding-top:72px;padding-bottom:72px"><div class="wrap"><div class="sec-head"><span class="eyebrow">Como cuidamos</span><h2>Nossos Pilares</h2></div><div class="pillar-grid">
-  <div class="pillar"><svg class="pillar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg><h3>Clareza</h3><p>Orientamos você para que compreenda seu tratamento e participe de cada decisão.</p></div>
-  <div class="pillar"><svg class="pillar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg><h3>Segurança</h3><p>Cuidamos da sua saúde com conhecimento técnico, planejamento e responsabilidade.</p></div>
-  <div class="pillar"><svg class="pillar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/></svg><h3>Confiança</h3><p>Construímos relações com honestidade, transparência e respeito.</p></div>
-  <div class="pillar"><svg class="pillar-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><h3>Acolhimento</h3><p>Respeitamos sua história, suas necessidades e seu tempo.</p></div>
+<section class="pillars" style="padding-top:56px;padding-bottom:48px"><div class="wrap"><div class="sec-head"><span class="eyebrow">Como cuidamos</span><h2>Nossos Pilares</h2></div><div class="pillar-grid">
+  <div class="pillar"><h3>Clareza</h3><p>Orientamos você para que compreenda seu tratamento e participe de cada decisão.</p></div>
+  <div class="pillar"><h3>Segurança</h3><p>Cuidamos da sua saúde com conhecimento técnico, planejamento e responsabilidade.</p></div>
+  <div class="pillar"><h3>Confiança</h3><p>Construímos relações com honestidade, transparência e respeito.</p></div>
+  <div class="pillar"><h3>Acolhimento</h3><p>Respeitamos sua história, suas necessidades e seu tempo.</p></div>
 </div></div></section>
 <!-- TRATAMENTOS -->
 <section id="tratamentos"><div class="wrap">
