@@ -116,6 +116,16 @@ nav.main{display:flex;gap:30px}nav.main a{text-decoration:none;color:var(--escur
 .tgroup li:nth-child(odd){background:var(--off)}
 .tgroup li:nth-child(even){background:var(--verde-row)}
 .t-arrow{color:var(--verde);font-size:19px;line-height:1;flex:none;transition:transform .2s}
+.tgroup li{padding:0}
+.proc{border:0;background:transparent;border-radius:0;margin:0}
+.proc>summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;font-family:'Montserrat',sans-serif;font-weight:400;font-size:15.5px;line-height:1.45;color:var(--escuro);min-height:0}
+.proc>summary::-webkit-details-marker{display:none}
+.proc>summary::after{content:none;display:none}
+.proc>summary:hover{color:var(--verde-esc)}
+.proc>summary:focus-visible{outline:2px solid var(--verde);outline-offset:-2px}
+.p-arrow{color:var(--verde);font-size:16px;line-height:1;flex:none;transition:transform .2s;opacity:.8}
+.proc[open] .p-arrow{transform:rotate(90deg)}
+.proc-desc{margin:0;padding:0 20px 14px 20px;font-family:'Montserrat',sans-serif;font-size:14.5px;line-height:1.6;color:var(--cinza);font-weight:400}
 .photo-slot{width:100%;aspect-ratio:4/3;border-radius:14px;background:linear-gradient(135deg,#E7DFD2,#EFEAE3);border:1px solid var(--bege);display:flex;align-items:center;justify-content:center;color:var(--cinza);font-size:13.5px;letter-spacing:.02em;text-align:center;padding:16px}
 .photo-slot.tall{aspect-ratio:4/3;height:100%;min-height:280px}
 /* Details - shortened */
@@ -185,7 +195,7 @@ dialog#privacy{border:0;border-radius:20px;padding:32px;max-width:640px;width:ca
  .about-section{padding:28px 0 40px}.about-title{font-size:28px;margin-bottom:14px}.about-text p{font-size:15px;line-height:1.6;margin-bottom:16px}.about-photo{aspect-ratio:16/10;padding:20px}
  .d-img img,.photo-slot.tall{height:240px;min-height:240px}
  .detail.flip .d-grid .d-img{order:0}.detail{padding:34px 0}
- .ind-grid{grid-template-columns:1fr}.treat-grid{grid-template-columns:1fr}.treat-groups{columns:1}.tgroup{margin-bottom:14px}.tgroup summary{padding:14px 16px;font-size:19px}.tgroup li{padding:11px 16px;font-size:15px}#tratamentos{padding:56px 0 64px}
+ .ind-grid{grid-template-columns:1fr}.treat-grid{grid-template-columns:1fr}.treat-groups{columns:1}.tgroup{margin-bottom:14px}.tgroup summary{padding:14px 16px;font-size:19px}.tgroup li{padding:0;font-size:15px}.proc>summary{padding:11px 16px;font-size:15px}.proc-desc{padding:0 16px 12px 16px;font-size:14px}#tratamentos{padding:56px 0 64px}
  .closing{padding-bottom:56px}.closing-block{padding:44px 24px 40px;border-radius:16px}.closing-title{font-size:30px;margin-bottom:22px}.closing-body p{font-size:16.5px;line-height:1.6}.closing-sign{font-size:18px;margin-top:28px}
  .logo-foot img{height:54px}.f-grid{grid-template-columns:1fr;gap:22px}
  .google-proof{max-width:100%}
@@ -247,50 +257,50 @@ dialog#privacy{border:0;border-radius:20px;padding:32px;max-width:640px;width:ca
   <div class="treat-all">
     <div class="treat-groups">
       <details class="tgroup"><summary>Implantes <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
-        <li>Implantes dentários</li>
-        <li>Implantes zigomáticos</li>
-        <li>Enxerto ósseo</li>
-        <li>Manutenção de implantes</li>
+        <li><details class="proc"><summary>Implantes dentários <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Uma estrutura de titânio instalada no osso, que funciona como a raiz do dente e serve de base para colocar um dente fixo.</p></details></li>
+        <li><details class="proc"><summary>Implantes zigomáticos <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Implantes mais longos, fixados no osso da maçã do rosto, para quem não tem osso suficiente na parte de cima da boca.</p></details></li>
+        <li><details class="proc"><summary>Enxerto ósseo <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Um procedimento que repõe o osso perdido na boca, preparando o local para receber um implante.</p></details></li>
+        <li><details class="proc"><summary>Manutenção de implantes <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Consultas de acompanhamento e limpeza dos implantes, para manter a saúde da gengiva e a durabilidade do tratamento.</p></details></li>
       </ul></details>
       <details class="tgroup"><summary>Próteses <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
-        <li>Prótese protocolo</li>
-        <li>Prótese sobre implantes</li>
-        <li>Prótese fixa</li>
-        <li>Prótese parcial removível</li>
-        <li>Prótese total (dentadura)</li>
-        <li>Coroas dentárias</li>
+        <li><details class="proc"><summary>Prótese protocolo <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Uma prótese fixa de todos os dentes, presa sobre implantes, que devolve a mastigação e o sorriso de forma estável.</p></details></li>
+        <li><details class="proc"><summary>Prótese sobre implantes <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Dentes artificiais fixados sobre implantes, que substituem um ou mais dentes perdidos.</p></details></li>
+        <li><details class="proc"><summary>Prótese fixa <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Uma prótese presa aos dentes ou implantes, que não precisa ser retirada para comer ou falar.</p></details></li>
+        <li><details class="proc"><summary>Prótese parcial removível <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Uma prótese que repõe alguns dentes perdidos e pode ser retirada para a limpeza.</p></details></li>
+        <li><details class="proc"><summary>Prótese total (dentadura) <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">A prótese que substitui todos os dentes de uma arcada, devolvendo a mastigação e a estética do sorriso.</p></details></li>
+        <li><details class="proc"><summary>Coroas dentárias <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Uma capa que cobre o dente danificado ou enfraquecido, devolvendo sua forma, função e aparência.</p></details></li>
       </ul></details>
       <details class="tgroup"><summary>Ortodontia <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
-        <li>Aparelho ortodôntico fixo</li>
-        <li>Aparelho ortodôntico estético</li>
-        <li>Manutenção ortodôntica</li>
-        <li>Contenção ortodôntica</li>
+        <li><details class="proc"><summary>Aparelho ortodôntico fixo <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">O aparelho com bráquetes colados nos dentes, que movimenta os dentes aos poucos até alinhar o sorriso.</p></details></li>
+        <li><details class="proc"><summary>Aparelho ortodôntico estético <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Um aparelho que corrige o alinhamento dos dentes de forma mais discreta, com peças claras ou transparentes.</p></details></li>
+        <li><details class="proc"><summary>Manutenção ortodôntica <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">As consultas regulares para ajustar o aparelho e acompanhar a movimentação dos dentes.</p></details></li>
+        <li><details class="proc"><summary>Contenção ortodôntica <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Um dispositivo usado depois do aparelho para manter os dentes na posição conquistada.</p></details></li>
       </ul></details>
       <details class="tgroup"><summary>Endodontia <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
-        <li>Tratamento de canal</li>
-        <li>Retratamento de canal</li>
+        <li><details class="proc"><summary>Tratamento de canal <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">O tratamento da parte interna do dente, quando a polpa está inflamada ou infeccionada, para aliviar a dor e preservar o dente.</p></details></li>
+        <li><details class="proc"><summary>Retratamento de canal <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Um novo tratamento de canal em um dente que já foi tratado, quando o problema persiste ou retorna.</p></details></li>
       </ul></details>
       <details class="tgroup"><summary>Clínica Geral <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
-        <li>Consulta de diagnóstico</li>
-        <li>Limpeza dentária (profilaxia)</li>
-        <li>Restaurações dentárias</li>
-        <li>Tratamento de gengivite</li>
-        <li>Tratamento periodontal</li>
-        <li>Aplicação de flúor</li>
+        <li><details class="proc"><summary>Consulta de diagnóstico <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">A primeira consulta, em que avaliamos a saúde da sua boca e entendemos suas necessidades antes de planejar o tratamento.</p></details></li>
+        <li><details class="proc"><summary>Limpeza dentária (profilaxia) <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">A remoção de tártaro e placa bacteriana, para manter a gengiva saudável e prevenir doenças bucais.</p></details></li>
+        <li><details class="proc"><summary>Restaurações dentárias <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">A reconstrução da parte do dente danificada por cárie ou fratura, devolvendo sua forma e função.</p></details></li>
+        <li><details class="proc"><summary>Tratamento de gengivite <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">O tratamento da inflamação da gengiva, que causa vermelhidão, inchaço e sangramento.</p></details></li>
+        <li><details class="proc"><summary>Tratamento periodontal <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">O tratamento das doenças que atingem a gengiva e os tecidos que sustentam os dentes.</p></details></li>
+        <li><details class="proc"><summary>Aplicação de flúor <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">A aplicação de flúor sobre os dentes para fortalecer o esmalte e ajudar a prevenir cáries.</p></details></li>
       </ul></details>
       <details class="tgroup"><summary>Estética Dental <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
-        <li>Clareamento dental</li>
-        <li>Facetas de resina</li>
-        <li>Facetas de porcelana</li>
-        <li>Lentes de contato dental</li>
+        <li><details class="proc"><summary>Clareamento dental <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Um tratamento que clareia os dentes, suavizando manchas e o amarelamento com o tempo.</p></details></li>
+        <li><details class="proc"><summary>Facetas de resina <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Finas camadas de resina aplicadas sobre os dentes para corrigir cor, formato e pequenas imperfeições.</p></details></li>
+        <li><details class="proc"><summary>Facetas de porcelana <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Lâminas finas de porcelana coladas na frente dos dentes, para melhorar a cor, o formato e a harmonia do sorriso.</p></details></li>
+        <li><details class="proc"><summary>Lentes de contato dental <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Lâminas ultrafinas de porcelana que transformam a aparência dos dentes, com uma preparação mínima.</p></details></li>
       </ul></details>
       <details class="tgroup"><summary>Cirurgias Bucomaxilofaciais <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
-        <li>Extração dentária</li>
-        <li>Extração de sisos</li>
-        <li>Cirurgias pré-protéticas</li>
-        <li>Tratamento de lesões bucais</li>
-        <li>Avaliação de disfunções da ATM</li>
-        <li>Planejamento e acompanhamento de cirurgia ortognática</li>
+        <li><details class="proc"><summary>Extração dentária <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">A remoção de um dente que não pode ser mantido, feita com cuidado e planejamento.</p></details></li>
+        <li><details class="proc"><summary>Extração de sisos <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">A remoção dos dentes do siso, quando eles causam dor, inflamação ou falta de espaço na boca.</p></details></li>
+        <li><details class="proc"><summary>Cirurgias pré-protéticas <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">Pequenos procedimentos que preparam a boca para receber uma prótese com mais conforto e estabilidade.</p></details></li>
+        <li><details class="proc"><summary>Tratamento de lesões bucais <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">A avaliação e o tratamento de feridas, manchas e outras alterações dentro da boca.</p></details></li>
+        <li><details class="proc"><summary>Avaliação de disfunções da ATM <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">A avaliação das dores e estalos na articulação da mandíbula, que afetam a abertura da boca e a mastigação.</p></details></li>
+        <li><details class="proc"><summary>Planejamento e acompanhamento de cirurgia ortognática <span class="p-arrow" aria-hidden="true">›</span></summary><p class="proc-desc">O planejamento e o acompanhamento da cirurgia que corrige a posição dos ossos da face e da mandíbula.</p></details></li>
       </ul></details>
     </div>
     <div class="treat-cta"><a class="btn btn-sm" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Conheci%20a%20Amey%20Clinic%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação pelo WhatsApp</a></div>
