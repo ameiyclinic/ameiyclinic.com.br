@@ -210,6 +210,20 @@ dialog#privacy{border:0;border-radius:20px;padding:32px;max-width:640px;width:ca
  .cta-after{padding:28px 20px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.wa-float,.wa-float.wa-hidden{transition:none}}
+#duvidas{padding-bottom:64px}
+.smiles{padding:0 0 80px;background:var(--off)}
+.smiles-title{font-family:'Playfair Display',serif;font-size:40px;font-weight:400;line-height:1.25;color:var(--escuro);margin:0 0 36px}
+.smile-track{display:flex;align-items:stretch;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;padding:2px;scrollbar-width:none}
+.smile-track::-webkit-scrollbar{display:none}
+.smile-slide{flex:0 0 min(300px,78%);aspect-ratio:4/5;border-radius:10px;background:#ECE7DD;scroll-snap-align:start;scroll-snap-stop:always}
+.smile-dots{display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:2px;margin-top:14px}
+.smile-dot{width:44px;height:44px;min-width:44px;min-height:44px;border-radius:50%;border:0;padding:0;background:transparent;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.smile-dot::after{content:"";width:8px;height:8px;border-radius:999px;background:#CFC7BC;transition:background .2s,width .2s}
+.smile-dot[aria-current="true"]::after{background:var(--verde);width:20px}
+.smile-dot:focus-visible{outline:2px solid var(--verde);outline-offset:3px}
+@media(min-width:721px){.smile-slide{flex-basis:calc(31.5% - 11px)}}
+@media(max-width:720px){#duvidas{padding-bottom:48px}.smiles{padding-bottom:64px}.smiles-title{font-size:30px;margin-bottom:26px}.smile-dots{margin-top:10px}.smile-dot{width:34px;min-width:34px}}
+@media(prefers-reduced-motion:reduce){.smile-track{scroll-behavior:auto}}
 </style>
 </head>
 <body id="inicio">
@@ -366,7 +380,27 @@ dialog#privacy{border:0;border-radius:20px;padding:32px;max-width:640px;width:ca
   <div class="faq-end"><h3>Não encontrou sua dúvida?</h3><p>Nossa equipe está à disposição para orientar você.</p><a class="btn" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Conheci%20a%20Amey%20Clinic%20pelo%20site%20e%20gostaria%20de%20receber%20orienta%C3%A7%C3%B5es%20sobre%20o%20atendimento." target="_blank" rel="noopener">Falar com a Amey Clinic</a></div>
 </div></section>
 
-<section class="closing" aria-label="Mensagem institucional da Amey Clinic"><div class="wrap"><div class="closing-block"><h2 class="closing-title">Aqui, você é ouvido.</h2><div class="closing-body"><p>Cada decisão é explicada.</p><p>Cada cuidado é pensado com respeito à sua história.</p></div><p class="closing-sign">se ame, se cuide.</p></div></div></section>
+<section class="smiles" aria-label="Fotografias de pacientes da Amey Clinic"><div class="wrap">
+  <h2 class="smiles-title">Esse sorriso é Amey</h2>
+  <div class="smile-track" id="smileTrack">
+    <div class="smile-slide" role="img" aria-label="Espaço reservado para fotografia de paciente da campanha da Amey Clinic"></div>
+    <div class="smile-slide" role="img" aria-label="Espaço reservado para fotografia de paciente da campanha da Amey Clinic"></div>
+    <div class="smile-slide" role="img" aria-label="Espaço reservado para fotografia de paciente da campanha da Amey Clinic"></div>
+    <div class="smile-slide" role="img" aria-label="Espaço reservado para fotografia de paciente da campanha da Amey Clinic"></div>
+    <div class="smile-slide" role="img" aria-label="Espaço reservado para fotografia de paciente da campanha da Amey Clinic"></div>
+    <div class="smile-slide" role="img" aria-label="Espaço reservado para fotografia de paciente da campanha da Amey Clinic"></div>
+  </div>
+  <div class="smile-dots">
+    <button class="smile-dot" type="button" aria-label="Ir para a fotografia 1" aria-current="true" data-index="0"></button>
+    <button class="smile-dot" type="button" aria-label="Ir para a fotografia 2" aria-current="false" data-index="1"></button>
+    <button class="smile-dot" type="button" aria-label="Ir para a fotografia 3" aria-current="false" data-index="2"></button>
+    <button class="smile-dot" type="button" aria-label="Ir para a fotografia 4" aria-current="false" data-index="3"></button>
+    <button class="smile-dot" type="button" aria-label="Ir para a fotografia 5" aria-current="false" data-index="4"></button>
+    <button class="smile-dot" type="button" aria-label="Ir para a fotografia 6" aria-current="false" data-index="5"></button>
+  </div>
+</div></section>
+
+<section class="closing" aria-label="Mensagem institucional da Amey Clinic"><div class="wrap"><div class="closing-block"><h2 class="closing-title">Aqui, você é ouvido.</h2><div class="closing-body"><p>Cada decisão é explicada.</p><p>Cada cuidado é pensado com respeito à sua história.</p></div><p class="closing-sign">se ame, se cuide</p></div></div></section>
 </main>
 
 <footer id="contato"><div class="wrap">
@@ -408,6 +442,20 @@ if(revTrack){
   revTrack.addEventListener('scroll',function(){if(!revTicking){revTicking=true;requestAnimationFrame(function(){revSetActive(revCurrent());revFade();revTicking=false;});}},{passive:true});
   revFade();
   revDots.forEach(function(dot){dot.addEventListener('click',function(){var idx=parseInt(dot.getAttribute('data-index'),10);var card=revCards[idx];if(card){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;revTrack.scrollTo({left:card.offsetLeft-revTrack.offsetLeft,behavior:reduce?'auto':'smooth'});revSetActive(idx);}});});
+}
+var smileTrack=document.getElementById('smileTrack');
+if(smileTrack){
+  var smileSlides=smileTrack.querySelectorAll('.smile-slide');
+  var smileDots=document.querySelectorAll('.smile-dot');
+  var smileTicking=false;
+  function smileSetActive(idx){smileDots.forEach(function(d,i){d.setAttribute('aria-current',i===idx?'true':'false');});}
+  function smileCurrent(){
+    var trackLeft=smileTrack.getBoundingClientRect().left;var best=0;var bestDist=Infinity;
+    smileSlides.forEach(function(c,i){var d=Math.abs(c.getBoundingClientRect().left-trackLeft);if(d<bestDist){bestDist=d;best=i;}});
+    return best;
+  }
+  smileTrack.addEventListener('scroll',function(){if(!smileTicking){smileTicking=true;requestAnimationFrame(function(){smileSetActive(smileCurrent());smileTicking=false;});}},{passive:true});
+  smileDots.forEach(function(dot){dot.addEventListener('click',function(){var idx=parseInt(dot.getAttribute('data-index'),10);var slide=smileSlides[idx];if(slide){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;smileTrack.scrollTo({left:slide.offsetLeft-smileTrack.offsetLeft,behavior:reduce?'auto':'smooth'});smileSetActive(idx);}});});
 }
 var waFloat=document.querySelector('.wa-float');
 var indSection=document.querySelector('.indicators');
