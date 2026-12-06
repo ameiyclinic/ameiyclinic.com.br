@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--verde:#6B7D5A;--verde-esc:#59684B;--verde-soft:#E9EDE3;--verde-band:#D3DCC2;--verde-row:#EBF0E1;--off:#F5F2EC;--bege:#EFEAE3;--card:#FAF8F4;--cinza:#6E6E6E;--escuro:#3F3F3F;--champ:#CFC7BC;--radius:18px}
+:root{--verde:#6B7D5A;--verde-esc:#59684B;--verde-soft:#E9EDE3;--verde-band:#DCE5D8;--verde-row:#EDF2EA;--off:#F5F2EC;--bege:#EFEAE3;--card:#FAF8F4;--cinza:#6E6E6E;--escuro:#3F3F3F;--champ:#CFC7BC;--radius:18px}
 *{box-sizing:border-box}html{scroll-behavior:smooth;overflow-x:clip}
 body{margin:0;font-family:'Montserrat',sans-serif;background:var(--off);color:var(--escuro);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip;max-width:100%}
 h1,h2,h3,.serif{font-family:'Playfair Display',serif;font-weight:500;color:var(--escuro);line-height:1.2;margin:0;overflow-wrap:break-word}
@@ -100,36 +100,22 @@ nav.main{display:flex;gap:30px}nav.main a{text-decoration:none;color:var(--escur
 .t-more:hover{background:var(--verde-soft);border-color:var(--verde)}
 .t-more:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
 .t-more .t-arrow{font-size:16px}
+#tratamentos{padding:88px 0}
+#tratamentos .sec-head{margin-bottom:36px}
 .treat-all{margin-top:0}
-.treat-cta{text-align:center;margin-top:36px}
-.treat-all-head{margin-bottom:28px}
-.treat-all-head h3{font-size:23px;font-weight:500;color:var(--escuro);letter-spacing:.01em}
-.treat-groups{columns:3;column-gap:32px}
-.tgroup{background:var(--card);border-radius:16px;overflow:hidden;box-shadow:0 2px 12px rgba(89,104,75,.06);break-inside:avoid;margin-bottom:28px}
-.tgroup h4{font-family:'Montserrat',sans-serif;font-size:13px;letter-spacing:1.8px;text-transform:uppercase;font-weight:600;color:var(--verde-esc);margin:0;padding:15px 20px;background:var(--verde-band)}
-.tgroup.t-collapsible h4{cursor:pointer;position:relative;padding-right:48px}
-.tgroup.t-collapsible h4::after{content:"›";position:absolute;right:18px;top:50%;transform:translateY(-50%) rotate(90deg);font-size:20px;line-height:1;color:var(--verde-esc);transition:transform .2s}
-.tgroup.t-collapsed h4::after{transform:translateY(-50%) rotate(0deg)}
-.tgroup.t-collapsed ul{display:none}
+.treat-cta{text-align:center;margin-top:28px}
+.treat-groups{columns:3;column-gap:28px}
+.tgroup{background:var(--card);border-radius:8px;overflow:hidden;break-inside:avoid;margin-bottom:16px}
+.tgroup summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 20px;background:var(--verde-band);font-family:'Playfair Display',serif;font-weight:400;font-size:21px;line-height:1.25;color:var(--verde-esc)}
+.tgroup summary::-webkit-details-marker{display:none}
+.tgroup summary:hover{color:var(--verde)}
+.tgroup summary:focus-visible{outline:2px solid var(--verde);outline-offset:2px}
+.tgroup[open] summary .t-arrow{transform:rotate(90deg)}
 .tgroup ul{list-style:none;margin:0;padding:0}
-.tgroup li{margin:0}
-.tgroup li:nth-child(odd) .t-item{background:var(--card)}
-.tgroup li:nth-child(even) .t-item{background:var(--verde-row)}
-.t-item{border:0;border-radius:0;margin-top:0}
-.t-item summary{cursor:pointer;padding:13px 20px;font-weight:400;font-size:16px;color:var(--escuro);list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:0;line-height:1.4}
-.t-item summary::-webkit-details-marker{display:none}
-.t-item summary::after{content:none;display:none}
-.t-item summary:hover{color:var(--verde-esc)}
-.t-item summary:focus-visible{outline:2px solid var(--verde);outline-offset:2px;border-radius:4px}
-.t-item .t-arrow{transition:transform .2s}
-.t-item[open] .t-arrow{transform:rotate(90deg)}
-.t-item[open] summary{color:var(--verde-esc)}
-.t-desc{padding:2px 20px 16px}
-.t-desc p{margin:0 0 8px;font-size:13.5px;line-height:1.6;color:var(--cinza);font-weight:400}
-.t-wa{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:500;color:var(--verde-esc);text-decoration:none;border-bottom:1px solid #C3CFB4;padding-bottom:1px;line-height:1.4}
-.t-wa:hover{border-color:var(--verde)}
-.t-wa:focus-visible{outline:2px solid var(--verde);outline-offset:2px;border-radius:2px}
-.t-arrow{color:var(--verde);font-size:18px;line-height:1;flex:none;transition:transform .15s}
+.tgroup li{margin:0;padding:12px 20px;font-family:'Montserrat',sans-serif;font-weight:400;font-size:15.5px;line-height:1.45;color:var(--escuro)}
+.tgroup li:nth-child(odd){background:var(--off)}
+.tgroup li:nth-child(even){background:var(--verde-row)}
+.t-arrow{color:var(--verde);font-size:19px;line-height:1;flex:none;transition:transform .2s}
 .photo-slot{width:100%;aspect-ratio:4/3;border-radius:14px;background:linear-gradient(135deg,#E7DFD2,#EFEAE3);border:1px solid var(--bege);display:flex;align-items:center;justify-content:center;color:var(--cinza);font-size:13.5px;letter-spacing:.02em;text-align:center;padding:16px}
 .photo-slot.tall{aspect-ratio:4/3;height:100%;min-height:280px}
 /* Details - shortened */
@@ -199,7 +185,7 @@ dialog#privacy{border:0;border-radius:20px;padding:32px;max-width:640px;width:ca
  .about-section{padding:28px 0 40px}.about-title{font-size:28px;margin-bottom:14px}.about-text p{font-size:15px;line-height:1.6;margin-bottom:16px}.about-photo{aspect-ratio:16/10;padding:20px}
  .d-img img,.photo-slot.tall{height:240px;min-height:240px}
  .detail.flip .d-grid .d-img{order:0}.detail{padding:34px 0}
- .ind-grid{grid-template-columns:1fr}.treat-grid{grid-template-columns:1fr}.treat-groups{columns:1}.tgroup{margin-bottom:22px}.tgroup h4{padding:13px 16px}.t-item summary{font-size:15.5px;padding:12px 16px}.t-desc{padding:2px 16px 14px}.t-desc p{font-size:13px}
+ .ind-grid{grid-template-columns:1fr}.treat-grid{grid-template-columns:1fr}.treat-groups{columns:1}.tgroup{margin-bottom:14px}.tgroup summary{padding:14px 16px;font-size:19px}.tgroup li{padding:11px 16px;font-size:15px}#tratamentos{padding:56px 0 64px}
  .closing{padding-bottom:56px}.closing-block{padding:44px 24px 40px;border-radius:16px}.closing-title{font-size:30px;margin-bottom:22px}.closing-body p{font-size:16.5px;line-height:1.6}.closing-sign{font-size:18px;margin-top:28px}
  .logo-foot img{height:54px}.f-grid{grid-template-columns:1fr;gap:22px}
  .google-proof{max-width:100%}
@@ -260,41 +246,52 @@ dialog#privacy{border:0;border-radius:20px;padding:32px;max-width:640px;width:ca
   <div class="sec-head"><span class="eyebrow">Tratamentos</span><h2>Tratamentos realizados na Amey Clinic</h2></div>
   <div class="treat-all">
     <div class="treat-groups">
-      <div class="tgroup"><h4>Implantes e próteses</h4><ul>
-        <li><details class="t-item"><summary>Implante dentário <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Substitui a raiz de um dente perdido para depois receber a prótese. A indicação depende de avaliação clínica e exames.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20implante%20dent%C3%A1rio." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Implante zigomático <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Alternativa indicada em casos específicos de perda óssea na parte superior. Exige avaliação especializada e planejamento detalhado.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20implante%20zigom%C3%A1tico." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Prótese dentária <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Repõe dentes ausentes, de forma fixa ou removível, conforme cada caso. Ajuda na mastigação, na fala e no conforto.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20pr%C3%B3tese%20dent%C3%A1ria." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Prótese protocolo <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Prótese fixa apoiada sobre implantes, indicada para quem perdeu todos os dentes de uma arcada. O planejamento é individual.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20pr%C3%B3tese%20protocolo." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Prótese fixa <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Peça fixa sobre dente ou implante para repor um ou mais dentes. A escolha do tipo é definida após avaliação.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20pr%C3%B3tese%20fixa." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-      </ul></div>
-      <div class="tgroup"><h4>Ortodontia</h4><ul>
-        <li><details class="t-item"><summary>Aparelho ortodôntico <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Alinha os dentes e corrige a mordida aos poucos, com manutenções periódicas. O tempo de uso varia conforme cada caso.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20aparelho%20ortod%C3%B4ntico." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Aparelho estético <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Versão mais discreta do aparelho, com peças em tons próximos aos dos dentes. Segue o mesmo acompanhamento ortodôntico.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20aparelho%20est%C3%A9tico." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-      </ul></div>
-      <div class="tgroup"><h4>Canal e gengiva</h4><ul>
-        <li><details class="t-item"><summary>Tratamento de canal <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Trata a parte interna do dente quando há inflamação ou infecção. O objetivo é preservar o dente, após diagnóstico clínico.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20tratamento%20de%20canal." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Retratamento de canal <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Nova intervenção em um dente que já passou por canal, quando há necessidade clínica. É avaliado com exames e radiografia.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20retratamento%20de%20canal." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Tratamento de gengiva <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Cuida de inflamações e sangramentos na gengiva, com limpeza e orientações de higiene. A indicação depende da avaliação.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20tratamento%20de%20gengiva." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-      </ul></div>
-      <div class="tgroup"><h4>Cirurgias e extrações</h4><ul>
-        <li><details class="t-item"><summary>Extração de dente <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Remoção de um dente quando ele não pode ser mantido. A decisão é tomada após avaliação e conversa sobre as alternativas.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20extra%C3%A7%C3%A3o%20de%20dente." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Extração de siso <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Remoção do terceiro molar quando sua posição ou condição indica. A necessidade é avaliada com exame clínico e radiografia.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20extra%C3%A7%C3%A3o%20de%20siso." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Cirurgia bucomaxilofacial <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Área cirúrgica que trata questões dos ossos da face e da boca. Cada caso passa por avaliação e planejamento específicos.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20cirurgia%20bucomaxilofacial." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Cirurgia ortognática <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Cirurgia que corrige a posição dos maxilares, planejada junto com a ortodontia. É indicada apenas após estudo detalhado do caso.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20cirurgia%20ortogn%C3%A1tica." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-      </ul></div>
-      <div class="tgroup"><h4>Estética e restauração</h4><ul>
-        <li><details class="t-item"><summary>Clareamento dental <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Procedimento para clarear a cor dos dentes, feito com orientação profissional. Antes, é feita uma avaliação da saúde bucal.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20clareamento%20dental." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Facetas dentárias <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Lâminas finas aplicadas sobre os dentes para harmonizar forma e cor. A indicação é individual e depende de avaliação prévia.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20facetas%20dent%C3%A1rias." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Restauração dentária <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Recupera a parte de um dente afetada por cárie ou fratura, com material na cor do dente. O tipo é definido na avaliação.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20restaura%C3%A7%C3%A3o%20dent%C3%A1ria." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-      </ul></div>
-      <div class="tgroup"><h4>Prevenção e cuidados</h4><ul>
-        <li><details class="t-item"><summary>Limpeza dentária <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Remove placa e tártaro e ajuda a manter as gengivas saudáveis. Faz parte da prevenção e do acompanhamento regular.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20limpeza%20dent%C3%A1ria." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Tratamento de cárie <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Remove o tecido afetado pela cárie e restaura o dente. Quanto antes é identificado, mais simples costuma ser o cuidado.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20tratamento%20de%20c%C3%A1rie." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Radiografia panorâmica <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Exame de imagem que mostra dentes, ossos e articulações de uma só vez. Auxilia no diagnóstico e no planejamento.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20radiografia%20panor%C3%A2mica." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Tratamento de bruxismo <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Cuida do hábito de apertar ou ranger os dentes, que pode causar desgaste e dor. Pode incluir placa e orientações específicas.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20tratamento%20de%20bruxismo." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Tratamento de DTM e ATM <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Avalia dores e desconfortos na articulação da mandíbula, ao mastigar ou abrir a boca. O cuidado é definido após exame clínico.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20tratamento%20de%20DTM%20e%20ATM." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-        <li><details class="t-item"><summary>Avaliação odontológica <span class="t-arrow" aria-hidden="true">›</span></summary><div class="t-desc"><p>Primeira consulta para examinar a saúde bucal, entender suas queixas e orientar os próximos passos, com clareza.</p><a class="t-wa" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Gostaria%20de%20conversar%20sobre%20avalia%C3%A7%C3%A3o%20odontol%C3%B3gica." target="_blank" rel="noopener">Conversar no WhatsApp</a></div></details></li>
-      </ul></div>
+      <details class="tgroup"><summary>Implantes <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
+        <li>Implantes dentários</li>
+        <li>Implantes zigomáticos</li>
+        <li>Enxerto ósseo</li>
+        <li>Manutenção de implantes</li>
+      </ul></details>
+      <details class="tgroup"><summary>Próteses <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
+        <li>Prótese protocolo</li>
+        <li>Prótese sobre implantes</li>
+        <li>Prótese fixa</li>
+        <li>Prótese parcial removível</li>
+        <li>Prótese total (dentadura)</li>
+        <li>Coroas dentárias</li>
+      </ul></details>
+      <details class="tgroup"><summary>Ortodontia <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
+        <li>Aparelho ortodôntico fixo</li>
+        <li>Aparelho ortodôntico estético</li>
+        <li>Manutenção ortodôntica</li>
+        <li>Contenção ortodôntica</li>
+      </ul></details>
+      <details class="tgroup"><summary>Endodontia <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
+        <li>Tratamento de canal</li>
+        <li>Retratamento de canal</li>
+      </ul></details>
+      <details class="tgroup"><summary>Clínica Geral <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
+        <li>Consulta de diagnóstico</li>
+        <li>Limpeza dentária (profilaxia)</li>
+        <li>Restaurações dentárias</li>
+        <li>Tratamento de gengivite</li>
+        <li>Tratamento periodontal</li>
+        <li>Aplicação de flúor</li>
+      </ul></details>
+      <details class="tgroup"><summary>Estética Dental <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
+        <li>Clareamento dental</li>
+        <li>Facetas de resina</li>
+        <li>Facetas de porcelana</li>
+        <li>Lentes de contato dental</li>
+      </ul></details>
+      <details class="tgroup"><summary>Cirurgias Bucomaxilofaciais <span class="t-arrow" aria-hidden="true">›</span></summary><ul>
+        <li>Extração dentária</li>
+        <li>Extração de sisos</li>
+        <li>Cirurgias pré-protéticas</li>
+        <li>Tratamento de lesões bucais</li>
+        <li>Avaliação de disfunções da ATM</li>
+        <li>Planejamento e acompanhamento de cirurgia ortognática</li>
+      </ul></details>
     </div>
     <div class="treat-cta"><a class="btn btn-sm" href="https://wa.me/551120371867?text=Ol%C3%A1!%20Conheci%20a%20Amey%20Clinic%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20avalia%C3%A7%C3%A3o." target="_blank" rel="noopener">Agendar avaliação pelo WhatsApp</a></div>
   </div>
@@ -398,19 +395,6 @@ if(revTrack){
   revTrack.addEventListener('scroll',function(){if(!revTicking){revTicking=true;requestAnimationFrame(function(){revSetActive(revCurrent());revFade();revTicking=false;});}},{passive:true});
   revFade();
   revDots.forEach(function(dot){dot.addEventListener('click',function(){var idx=parseInt(dot.getAttribute('data-index'),10);var card=revCards[idx];if(card){var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;revTrack.scrollTo({left:card.offsetLeft-revTrack.offsetLeft,behavior:reduce?'auto':'smooth'});revSetActive(idx);}});});
-}
-var tGroups=document.querySelectorAll('.tgroup');
-if(tGroups.length){
-  var tMq=window.matchMedia('(max-width: 720px)');
-  function tApply(){tGroups.forEach(function(g){var h=g.querySelector('h4');if(!h){return;}
-    if(tMq.matches){g.classList.add('t-collapsible');if(!g.getAttribute('data-t-init')){g.classList.add('t-collapsed');g.setAttribute('data-t-init','1');}h.setAttribute('role','button');h.setAttribute('tabindex','0');h.setAttribute('aria-expanded',g.classList.contains('t-collapsed')?'false':'true');}
-    else{g.classList.remove('t-collapsible');g.classList.remove('t-collapsed');h.removeAttribute('role');h.removeAttribute('tabindex');h.removeAttribute('aria-expanded');}});}
-  tGroups.forEach(function(g){var h=g.querySelector('h4');if(!h){return;}
-    function tToggle(){if(!g.classList.contains('t-collapsible')){return;}var c=g.classList.toggle('t-collapsed');h.setAttribute('aria-expanded',c?'false':'true');}
-    h.addEventListener('click',tToggle);
-    h.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();tToggle();}});});
-  tApply();
-  if(tMq.addEventListener){tMq.addEventListener('change',tApply);}
 }
 var waFloat=document.querySelector('.wa-float');
 var indSection=document.querySelector('.indicators');
