@@ -487,6 +487,8 @@ if(openBtn&&privacy&&privacy.showModal){openBtn.addEventListener('click',functio
 var escutaDlg=document.getElementById('escuta');var trabDlg=document.getElementById('trabalhe');
 function openDlg(d){if(d&&d.showModal&&!d.open){d.showModal();}}
 document.querySelectorAll('[data-open]').forEach(function(el){el.addEventListener('click',function(e){e.preventDefault();openDlg(el.getAttribute('data-open')==='escuta'?escutaDlg:trabDlg);mobileNav.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
+if(window.location.hash==='#trabalhe'){openDlg(trabDlg);}
+window.addEventListener('hashchange',function(){if(window.location.hash==='#trabalhe'){openDlg(trabDlg);}});
 [escutaDlg,trabDlg].forEach(function(d){if(!d){return;}var cb=d.querySelector('[data-close]');if(cb){cb.addEventListener('click',function(){d.close();});}d.addEventListener('click',function(e){if(e.target===d){d.close();}});});
 var escutaSend=document.getElementById('escutaSend');var motivoSel='';var escutaMsg=document.getElementById('escutaMsg');
 if(escutaDlg&&escutaSend){escutaDlg.querySelectorAll('input[name="motivo"]').forEach(function(r){r.addEventListener('change',function(){motivoSel=r.value;escutaSend.disabled=false;});});escutaSend.addEventListener('click',function(){if(!motivoSel){return;}var href='mailto:contato.ameyclinic@gmail.com?subject='+encodeURIComponent('Canal de Escuta – '+motivoSel);var msg=escutaMsg?escutaMsg.value.trim():'';if(msg){href+='&body='+encodeURIComponent(msg);}window.location.href=href;escutaDlg.close();});}
